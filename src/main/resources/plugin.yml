@@ -1,0 +1,44 @@
+name: NationsSMP
+version: 1.0.1
+main: com.nationssmp.NationsSMP
+api-version: 1.20
+authors: [NationsSMP]
+description: Nations SMP — army of real animals, oaths, dragon, glitch.
+
+commands:
+  herd:
+    description: Manage your animal herd
+    usage: /herd <status|call|dismiss>
+    permission: nationssmp.player
+  nation:
+    description: View or manage your nation
+    usage: /nation <info|animals>
+    permission: nationssmp.player
+  givebots:
+    description: Stage inheritance before death
+    usage: /givebots <nationName>
+    permission: nationssmp.player
+  I:
+    description: Swear an oath to another nation
+    usage: /I BEAR OATH TO <player> <title> OF <nation>
+    permission: nationssmp.player
+  bookcommand:
+    description: Use the Book of Command (must be holding it)
+    usage: /bookcommand <playerName>
+    permission: nationssmp.player
+  summondragon:
+    description: Summon/locate the dragon if you own the throne
+    usage: /summondragon
+    permission: nationssmp.player
+  nsadmin:
+    description: Admin tools
+    usage: /nsadmin <spawnitems|resetglitch|resetthrone|listlands|spawnherd|killherd|givesword>
+    permission: nationssmp.admin
+
+permissions:
+  nationssmp.player:
+    description: Standard player permission
+    default: true
+  nationssmp.admin:
+    description: Admin commands
+    default: op
